@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ToDoList</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main-container">
+      <div class="container">
+         <h1 class="title">MyToDoList</h1>
+
+         <div class="input-section">
+            <input type="text" id="taskInput" placeholder="Enter new task" />
+            <button id="addBtn">Add Task</button>
+         </div>
+         <div class="filter-section">
+             <button data-filter="all">All</button>
+             <button data-filter="completed">Completed</button>
+             <button data-filter="pending">Pending</button>
+          </div>
+       </div> 
+       <ul id="task-list"></ul>
+    </div>
+    <script src="Script.js"></script>
+</body>
+</html>
